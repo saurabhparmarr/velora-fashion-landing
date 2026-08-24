@@ -7,19 +7,19 @@ import BrandStory from "./components/BrandStory";
 import Newsletter from "./components/Newsletter";
 import Footer from "./components/Footer";
 
-function App() {
+export default function App() {
   return (
-    <main className="relative z-10 overflow-x-hidden bg-[#f5f3ef] text-[#171717]">
+    <div className="relative min-h-[100dvh] w-full overflow-x-hidden bg-[#171717] text-white">
       <Navbar />
-      <Hero />
-      <Marquee />
-      <FeaturedProducts />
-      <Collections />
-      <BrandStory />
-      <Newsletter />
+      <main className="w-full bg-[#171717]">
+        <Hero />
+        <Marquee />
+        <FeaturedProducts />
+        <Collections />
+        <BrandStory />
+        <Newsletter />
+      </main>
       <Footer />
-    </main>
+    </div>
   );
 }
-
-export default App;
